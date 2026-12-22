@@ -1,0 +1,11 @@
+{
+  "id": "my-plugin",
+  "name": "My Plugin",
+  "version": "0.1.0",
+  "description": "Starter plugin: a dashboard view and a story menu action.",
+  "author": "Your Name",
+  "homepage": "https://github.com/your-name/boardpond-my-plugin",
+  "icon": "🧩",
+  "main": "dist/plugin.js",
+  "apiVersion": 1
+}
